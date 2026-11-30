@@ -1,0 +1,106 @@
+{
+ "title": "भरत ने 14 साल कहाँ बिताए",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana (Gita Press numbering), Ayodhya Kanda 82 and 98-104: Bharata refuses the throne and goes with the army and the citizens to Chitrakoota to bring Rama back",
+  "Ayodhya Kanda 104-111: Rama refuses; he will keep his father's word and return only after fourteen years",
+  "Ayodhya Kanda 112.21-22: 'adhirohārya pādābhyāṃ pāduke hemabhūṣite' - Bharata asks Rama to step onto the gold-adorned sandals; Rama steps on them and gives them to Bharata",
+  "Ayodhya Kanda 112.23-26: Bharata's vow - for fourteen years he will wear matted hair and bark, live outside the city on fruits and roots, and if Rama does not return on the first day after the fourteenth year he will enter the fire",
+  "Ayodhya Kanda 113.1-2: Bharata places the sandals on his head and returns to Ayodhya with Shatrughna",
+  "Ayodhya Kanda 115.1-16: Bharata does not stay in Ayodhya; he goes to Nandigrama, consecrates the sandals on the throne and holds the royal umbrella over them himself; the kingdom is a trust (nyasa) of his brother",
+  "Ayodhya Kanda 115.22-25: every affair of state is first reported to the sandals, then carried out; Bharata lives in bark and matted hair",
+  "Ramcharitmanas, Ayodhya Kanda (Tulsidas, later retelling) doha 324: 'mahi khani kusa sāṃtharī saṃvārī' - he dug the earth and slept on a bed of kusha grass (popular version, not in Valmiki)",
+  "Yuddha Kanda 125-126 (some editions 128): Rama sends Hanuman ahead; Hanuman finds Bharata at Nandigrama in bark and matted hair, the sandals before him",
+  "Yuddha Kanda 127.53-55 (some editions 130): Bharata himself puts the sandals on Rama's feet and says 'this kingdom, kept as your trust, I return to you'",
+  "No violence shown."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि भरत चौदह साल, अयोध्या के महल में रहे ही नहीं?",
+   "caps": "क्या आप *जानते हैं | कि *भरत | *चौदह साल | *अयोध्या के | *महल में | रहे ही *नहीं?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "राजगद्दी ठुकराकर, भरत पूरी प्रजा के साथ, राम को लौटाने चित्रकूट पहुँचे।",
+   "caps": "*राजगद्दी | *ठुकराकर | *भरत | पूरी *प्रजा के साथ | राम को *लौटाने | *चित्रकूट पहुँचे"
+  },
+  {
+   "text": "पर राम बोले, पिता का वचन नहीं टूटेगा, मैं चौदह साल बाद ही लौटूँगा।",
+   "caps": "पर *राम बोले | पिता का *वचन | *नहीं टूटेगा | मैं *चौदह साल | *बाद ही | *लौटूँगा"
+  },
+  {
+   "text": "तब भरत ने, सोने से सजी दो पादुकाएँ आगे रखीं।",
+   "caps": "तब *भरत ने | *सोने से सजी | दो *पादुकाएँ | *आगे रखीं"
+  },
+  {
+   "text": "राम ने उन पर पैर रखा, और वही पादुकाएँ भरत को दे दीं।",
+   "caps": "राम ने *उन पर | *पैर रखा | और *वही पादुकाएँ | *भरत को | *दे दीं"
+  },
+  {
+   "text": "भरत ने प्रण लिया, चौदह साल मैं भी जटा और वल्कल पहनूँगा, फल-मूल खाऊँगा।",
+   "caps": "भरत ने *प्रण लिया | *चौदह साल | मैं भी *जटा | और *वल्कल पहनूँगा | *फल-मूल खाऊँगा"
+  },
+  {
+   "text": "और अगर पहले ही दिन आप न लौटे, तो मैं अग्नि में प्रवेश कर लूँगा।",
+   "caps": "और अगर *पहले ही दिन | आप *न लौटे | तो मैं *अग्नि में | *प्रवेश | *कर लूँगा"
+  },
+  {
+   "text": "पादुकाएँ सिर पर रखकर, भरत अयोध्या लौटे।",
+   "caps": "*पादुकाएँ | *सिर पर रखकर | भरत *अयोध्या लौटे"
+  },
+  {
+   "text": "पर महल में नहीं रुके, नगर के बाहर, नंदीग्राम चले गए।",
+   "caps": "पर *महल में | *नहीं रुके | नगर के *बाहर | *नंदीग्राम | *चले गए"
+  },
+  {
+   "text": "वहाँ राजसिंहासन पर, राम की पादुकाएँ रखीं, और ख़ुद उन पर छत्र लगाया।",
+   "caps": "वहाँ *राजसिंहासन पर | राम की *पादुकाएँ रखीं | और *ख़ुद | उन पर *छत्र लगाया"
+  },
+  {
+   "text": "राज का हर काम, पहले पादुकाओं को सुनाते, फिर करते।",
+   "caps": "राज का *हर काम | पहले *पादुकाओं को | *सुनाते | फिर *करते"
+  },
+  {
+   "text": "रामचरितमानस के अनुसार, वे ज़मीन खोदकर, कुश के बिछौने पर सोते थे।",
+   "caps": "*रामचरितमानस | के *अनुसार | वे *ज़मीन खोदकर | *कुश के | *बिछौने पर | *सोते थे"
+  },
+  {
+   "text": "यानी चौदह साल, अयोध्या का राज, एक तपस्वी ने चलाया, जो ख़ुद को सिर्फ़ सेवक मानता था।",
+   "caps": "यानी *चौदह साल | अयोध्या का *राज | एक *तपस्वी ने | *चलाया | जो *ख़ुद को | सिर्फ़ *सेवक | *मानता था"
+  },
+  {
+   "text": "चौदह साल पूरे होने को थे, तो राम ने हनुमान जी को आगे भेजा।",
+   "caps": "*चौदह साल | *पूरे होने को थे | *तो राम ने | *हनुमान जी को | *आगे भेजा"
+  },
+  {
+   "text": "हनुमान जी ने भरत को, जटा बाँधे, दुबला-पतला, उन्हीं पादुकाओं के आगे बैठे पाया।",
+   "caps": "हनुमान जी ने *भरत को | *जटा बाँधे | *दुबला-पतला | उन्हीं *पादुकाओं | के *आगे | *बैठे पाया"
+  },
+  {
+   "text": "राम आए, तो भरत ने ख़ुद, पादुकाएँ राम के चरणों में पहनाईं।",
+   "caps": "*राम आए | तो *भरत ने ख़ुद | *पादुकाएँ | राम के *चरणों में | *पहनाईं"
+  },
+  {
+   "text": "और बोले, आपकी धरोहर, आपका राज्य, आपको लौटाता हूँ।",
+   "caps": "और *बोले | आपकी *धरोहर | आपका *राज्य | आपको *लौटाता हूँ"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, सच्चा प्रेम, अधिकार नहीं, सेवा माँगता है।",
+   "caps": "*सीख यही है | *सच्चा प्रेम | *अधिकार नहीं | *सेवा | *माँगता है",
+   "gap": 0.15
+  }
+ ]
+}
