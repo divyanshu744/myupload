@@ -30,12 +30,12 @@ only folk/later tradition, say "मान्यता है" and mark it in sou
 - [x] krauncha-shloka | पहला श्लोक कैसे बना | Valmiki Ramayana, Bala Kanda 2 | क्या आप जानते हैं, दुनिया का पहला श्लोक एक पक्षी के दुख से निकला? (posted 2026-12-25)
 - [x] vibhishan-tilak | युद्ध से पहले राजा विभीषण | Valmiki Ramayana, Yuddha Kanda 19 | क्या आप जानते हैं, राम ने युद्ध से पहले ही विभीषण को लंका का राजा बना दिया था? (posted 2026-12-26)
 - [x] bharat-nandigram | भरत ने 14 साल कहाँ बिताए | Valmiki Ramayana, Ayodhya Kanda 115 | क्या आप जानते हैं, भरत 14 साल अयोध्या के महल में नहीं रहे? (posted 2026-12-27)
-- [ ] bhima-hanuman | भीम और हनुमान की मुलाक़ात | Mahabharata, Vana Parva 146-150 | क्या आप जानते हैं, हनुमान जी महाभारत में भी आते हैं?
+- [x] bhima-hanuman | भीम और हनुमान की मुलाक़ात | Mahabharata, Vana Parva 146-150 | क्या आप जानते हैं, हनुमान जी महाभारत में भी आते हैं? (posted 2026-12-28)
 - [ ] parashuram-dhanush | परशुराम का विष्णु धनुष | Valmiki Ramayana, Bala Kanda 74-76 | क्या आप जानते हैं, शिव धनुष टूटने के बाद राम को एक और धनुष चढ़ाना पड़ा?
 - [ ] kumbhakarna-jagana | कुंभकर्ण को कैसे जगाया | Valmiki Ramayana, Yuddha Kanda 60 | क्या आप जानते हैं, कुंभकर्ण को जगाने के लिए हाथी उस पर चलाए गए?
 - [ ] ram-rajya | राम राज्य कितने साल चला | Valmiki Ramayana, Bala Kanda 1 and Yuddha Kanda 128 | क्या आप जानते हैं, वाल्मीकि के अनुसार राम ने ग्यारह हज़ार साल राज किया?
 - [ ] jambavan | जाम्बवान ने हनुमान को याद दिलाया | Valmiki Ramayana, Kishkindha Kanda 66-67 | क्या आप जानते हैं, हनुमान जी अपनी शक्ति भूल गए थे?
 - [ ] ram-sarayu | राम ने पृथ्वी कैसे छोड़ी | Valmiki Ramayana, Uttara Kanda 110 | क्या आप जानते हैं, राम ने सरयू नदी में देह त्यागी थी?
-- [ ] barbarik | बर्बरीक, जिसने पूरा युद्ध देखा | Skanda Purana (Kaumarika Khanda) tradition | क्या आप जानते हैं, महाभारत का पूरा युद्ध एक कटे हुए सिर ने देखा?
-- [ ] ashtavakra | अष्टावक्र | Mahabharata, Vana Parva 132-134 | क्या आप जानते हैं, आठ जगह से टेढ़े बालक ने राजा जनक की सभा जीत ली?
+- [x] barbarik | बर्बरीक, जिसने पूरा युद्ध देखा | Skanda Purana (Kaumarika Khanda) tradition | क्या आप जानते हैं, महाभारत का पूरा युद्ध एक कटे हुए सिर ने देखा? (skipped 2026-12-01: already in Metricool from the older batch, posting 2026-12-07)
+- [x] ashtavakra | अष्टावक्र | Mahabharata, Vana Parva 132-134 | क्या आप जानते हैं, आठ जगह से टेढ़े बालक ने राजा जनक की सभा जीत ली? (skipped 2026-12-01: already in Metricool from the older batch, posting 2026-12-02)
 - [ ] nachiketa | नचिकेता और यमराज | Katha Upanishad 1.1-1.2 | क्या आप जानते हैं, एक बच्चे ने यमराज से तीन वरदान माँगे?

@@ -1,0 +1,112 @@
+{
+ "title": "भीम और हनुमान की मुलाक़ात",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Mahabharata, Vana Parva (Aranyaka Parva), Tirtha-yatra / Saugandhika-harana section, adhyayas 146-150 (Critical Edition numbering; Gita Press 146-151)",
+  "Vana Parva 146: the Pandavas live at Badarikashrama near Gandhamadana; the north-east wind carries a divine thousand-petalled saugandhika lotus to Draupadi, she asks Bhima to bring more; Bhima climbs Gandhamadana with his mace, roaring and frightening the animals",
+  "Vana Parva 146-147: in a great plantain (kadali) grove Hanuman lies across the narrow path; Bhima's roar wakes him; Bhima orders him to move",
+  "Vana Parva 147: Hanuman says he is old and ill and cannot rise, and asks Bhima to move his tail aside and pass; Bhima first tries with his left hand, then with both hands, sweating and straining, and cannot move the tail at all; ashamed, he bows and asks who he is",
+  "Vana Parva 147-148: Hanuman reveals himself as the son of Vayu (the Wind), Bhima's elder brother, and briefly tells of Rama",
+  "Vana Parva 149: Bhima asks to see the form in which Hanuman crossed the ocean; Hanuman grows as large as a mountain (like the Vindhya); Bhima cannot bear to look and closes his eyes",
+  "Vana Parva 150: Hanuman embraces Bhima, whose fatigue vanishes and strength returns; boon: in the war, when Bhima roars, Hanuman will add his roar, and he will stay on the flag of Arjuna's chariot; he shows Bhima the way to the lotus lake",
+  "Arjuna is called Kapidhvaja ('the one with the monkey banner') throughout the Mahabharata and in Bhagavad Gita 1.20",
+  "The lesson line (humility over pride in strength) is the traditional reading of this episode; no violence shown."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि महाबली भीम, हनुमान जी की पूँछ तक नहीं हिला पाए थे?",
+   "caps": "क्या आप *जानते हैं | कि *महाबली भीम | *हनुमान जी की | *पूँछ तक | नहीं *हिला पाए थे?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "वनवास में पांडव, हिमालय पर बदरी आश्रम में रहते थे।",
+   "caps": "*वनवास में | *पांडव | *हिमालय पर | *बदरी आश्रम में | रहते *थे"
+  },
+  {
+   "text": "एक दिन हवा उड़ाकर, हज़ार पंखुड़ियों वाला, एक सुगंधित कमल ले आई।",
+   "caps": "एक दिन *हवा उड़ाकर | *हज़ार पंखुड़ियों वाला | एक *सुगंधित कमल | ले *आई"
+  },
+  {
+   "text": "द्रौपदी बोलीं, भीम, मुझे ऐसे और कमल ला दो।",
+   "caps": "*द्रौपदी बोलीं | *भीम | मुझे *ऐसे और कमल | *ला दो"
+  },
+  {
+   "text": "भीम गदा उठाकर, गंधमादन पर्वत पर चढ़े, और ज़ोर से गर्जना की।",
+   "caps": "भीम *गदा उठाकर | *गंधमादन पर्वत पर | *चढ़े | और ज़ोर से *गर्जना की"
+  },
+  {
+   "text": "रास्ते में, केले के एक वन में, एक बूढ़ा वानर लेटा था, पूँछ रास्ते पर फैलाए।",
+   "caps": "*रास्ते में | *केले के | एक *वन में | एक *बूढ़ा वानर | *लेटा था | *पूँछ | रास्ते पर *फैलाए"
+  },
+  {
+   "text": "भीम बोले, हटो, मुझे जाने दो।",
+   "caps": "भीम *बोले | *हटो | मुझे *जाने दो"
+  },
+  {
+   "text": "वानर बोला, मैं बूढ़ा हूँ, उठ नहीं सकता, तुम ख़ुद मेरी पूँछ हटा दो।",
+   "caps": "*वानर बोला | मैं *बूढ़ा हूँ | *उठ नहीं सकता | तुम *ख़ुद | मेरी *पूँछ | *हटा दो"
+  },
+  {
+   "text": "भीम ने एक हाथ से पूँछ उठानी चाही, वो हिली तक नहीं।",
+   "caps": "भीम ने *एक हाथ से | *पूँछ | *उठानी चाही | वो *हिली | तक *नहीं"
+  },
+  {
+   "text": "फिर दोनों हाथों से पूरा ज़ोर लगाया, पसीना छूट गया, पर पूँछ ज़रा भी नहीं हिली।",
+   "caps": "फिर *दोनों हाथों से | पूरा *ज़ोर लगाया | *पसीना | *छूट गया | पर पूँछ *ज़रा भी | नहीं *हिली"
+  },
+  {
+   "text": "भीम ने सिर झुकाकर पूछा, आप कौन हैं?",
+   "caps": "भीम ने *सिर झुकाकर | *पूछा | आप *कौन हैं?"
+  },
+  {
+   "text": "वानर बोले, मैं हनुमान हूँ, पवन देव का पुत्र, यानी तुम्हारा बड़ा भाई।",
+   "caps": "वानर *बोले | मैं *हनुमान हूँ | *पवन देव का | *पुत्र | यानी *तुम्हारा | *बड़ा भाई"
+  },
+  {
+   "text": "भीम ने विनती की, समुद्र लाँघने वाला रूप दिखाइए।",
+   "caps": "भीम ने *विनती की | *समुद्र लाँघने | वाला *रूप | *दिखाइए"
+  },
+  {
+   "text": "हनुमान जी पर्वत जितने बड़े हो गए, और भीम ने आँखें बंद कर लीं।",
+   "caps": "हनुमान जी *पर्वत जितने | *बड़े हो गए | और *भीम ने | *आँखें | *बंद कर लीं"
+  },
+  {
+   "text": "फिर उन्होंने भीम को गले लगाया, और भीम की सारी थकान मिट गई।",
+   "caps": "फिर उन्होंने *भीम को | *गले लगाया | और *भीम की | सारी *थकान | *मिट गई"
+  },
+  {
+   "text": "और कमल वाले सरोवर का, रास्ता भी दिखाया।",
+   "caps": "और *कमल वाले | *सरोवर का | *रास्ता भी | *दिखाया"
+  },
+  {
+   "text": "और वरदान दिया, युद्ध में मैं अर्जुन के रथ की ध्वजा पर रहूँगा।",
+   "caps": "और *वरदान दिया | *युद्ध में | मैं *अर्जुन के | *रथ की | *ध्वजा पर | *रहूँगा"
+  },
+  {
+   "text": "जब तुम गरजोगे, मैं भी साथ गरजूँगा, और शत्रु काँप उठेंगे।",
+   "caps": "जब तुम *गरजोगे | मैं भी *साथ | *गरजूँगा | और *शत्रु | *काँप उठेंगे"
+  },
+  {
+   "text": "इसीलिए अर्जुन को, कपिध्वज कहा जाता है, यानी जिसकी ध्वजा पर वानर हो।",
+   "caps": "*इसीलिए | *अर्जुन को | *कपिध्वज | कहा *जाता है | यानी जिसकी *ध्वजा पर | *वानर हो"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, बल का घमंड मत करो, विनम्रता ही सबसे बड़ी शक्ति है।",
+   "caps": "*सीख यही है | बल का *घमंड | *मत करो | *विनम्रता ही | सबसे बड़ी *शक्ति है",
+   "gap": 0.15
+  }
+ ]
+}
