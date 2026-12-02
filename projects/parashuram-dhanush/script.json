@@ -1,0 +1,125 @@
+{
+ "title": "परशुराम का विष्णु धनुष",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 74: after the four weddings Dasharatha's party leaves Mithila for Ayodhya; birds cry ominously while deer pass on the right; a fierce wind blows, darkness covers the sun, the earth shakes",
+  "Bala Kanda 74.17-20: Parashurama (Jamadagnya, of the Bhrigu line), with matted hair, an axe (parashu) on his shoulder and a bow like lightning and a fierce arrow in hand, appears before them; Vasishtha and the sages offer him arghya",
+  "Bala Kanda 75.1-4: he tells Rama he has heard of the breaking of the bow, and asks him to string this bow and fix an arrow to it; if he can, he will give him a duel",
+  "Bala Kanda 75.5-9: Dasharatha, frightened, pleads with joined palms for his sons' safety; Parashurama disregards him and speaks to Rama",
+  "Bala Kanda 75.11-20: Vishwakarma made two divine bows; one was given to Shiva (Tryambaka), the other to Vishnu; Shiva's bow was given to Devarata of Videha (Janaka's ancestor); Vishnu gave his bow to Richika of the Bhrigus, it passed to Jamadagni and then to Parashurama",
+  "Bala Kanda 76.1-8: Rama takes the bow and arrow from Parashurama's hand, strings it and fixes the arrow; says that since Parashurama is a Brahmin (and related to Vishwamitra) he will not kill him, but the arrow cannot go in vain: it will destroy either his power of movement or the worlds he won by austerity",
+  "Bala Kanda 76.10-20: Parashurama's lustre fades; he recognises Rama as Vishnu; he asks Rama not to take his movement (he gave the earth to Kashyapa and does not stay on it at night) but to destroy his worlds; Rama shoots and the worlds are destroyed; Parashurama circumambulates Rama and goes to Mount Mahendra",
+  "Bala Kanda 77.1-5: Rama gives the bow and arrow to Varuna; the party continues to Ayodhya",
+  "In Valmiki the meeting happens on the road back to Ayodhya, not in Janaka's court; the long argument between Lakshmana and Parashurama in Janaka's assembly is from Tulsidas's Ramcharitmanas (Bal Kand, Parashurama-Lakshmana samvad), not Valmiki",
+  "The lesson line (strength with humility) is the traditional reading of this episode; no violence shown."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि शिव धनुष तोड़ने के बाद, राम को एक और धनुष चढ़ाना पड़ा था?",
+   "caps": "क्या आप *जानते हैं | कि *शिव धनुष | *तोड़ने के बाद | *राम को | एक और *धनुष | *चढ़ाना पड़ा था?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "सीता से विवाह के बाद, राजा दशरथ बारात लेकर, अयोध्या लौट रहे थे।",
+   "caps": "*सीता से | *विवाह के बाद | राजा *दशरथ | *बारात लेकर | *अयोध्या | *लौट रहे थे"
+  },
+  {
+   "text": "रास्ते में अचानक आँधी चली, अंधेरा छा गया, और धरती काँपने लगी।",
+   "caps": "रास्ते में *अचानक | *आँधी चली | *अंधेरा | *छा गया | और *धरती | *काँपने लगी"
+  },
+  {
+   "text": "सामने खड़े थे परशुराम, कंधे पर फरसा, और हाथ में एक विशाल धनुष।",
+   "caps": "*सामने खड़े थे | *परशुराम | कंधे पर *फरसा | और *हाथ में | एक *विशाल धनुष"
+  },
+  {
+   "text": "वाल्मीकि रामायण में, ये मुलाक़ात जनक की सभा में नहीं, लौटते हुए रास्ते में होती है।",
+   "caps": "*वाल्मीकि | *रामायण में | ये *मुलाक़ात | *जनक की सभा | में *नहीं | *लौटते हुए | *रास्ते में | होती *है"
+  },
+  {
+   "text": "परशुराम बोले, राम, तुमने शिव धनुष तोड़ा, मैंने सुना।",
+   "caps": "*परशुराम बोले | *राम | तुमने *शिव धनुष | *तोड़ा | मैंने *सुना"
+  },
+  {
+   "text": "अब ये विष्णु का धनुष चढ़ाकर दिखाओ।",
+   "caps": "अब ये *विष्णु का | *धनुष | *चढ़ाकर | *दिखाओ"
+  },
+  {
+   "text": "विश्वकर्मा ने दो दिव्य धनुष बनाए थे।",
+   "caps": "*विश्वकर्मा ने | *दो | *दिव्य धनुष | *बनाए थे"
+  },
+  {
+   "text": "एक मिला भगवान शिव को, जो जनक के कुल में आया।",
+   "caps": "एक मिला *भगवान शिव को | जो *जनक के | *कुल में | *आया"
+  },
+  {
+   "text": "और दूसरा भगवान विष्णु को, जो परशुराम के पिता तक पहुँचा।",
+   "caps": "और *दूसरा | भगवान *विष्णु को | जो *परशुराम के | *पिता तक | *पहुँचा"
+  },
+  {
+   "text": "राजा दशरथ डर गए, हाथ जोड़कर बोले, मेरे बेटों को अभय दीजिए।",
+   "caps": "राजा *दशरथ | *डर गए | *हाथ जोड़कर | *बोले | मेरे *बेटों को | *अभय दीजिए"
+  },
+  {
+   "text": "पर परशुराम ने उनकी एक न सुनी।",
+   "caps": "पर *परशुराम ने | उनकी *एक | न *सुनी"
+  },
+  {
+   "text": "तब राम ने उनके हाथ से धनुष लिया, और पल भर में डोरी चढ़ा दी।",
+   "caps": "तब *राम ने | उनके *हाथ से | *धनुष लिया | और *पल भर में | *डोरी | *चढ़ा दी"
+  },
+  {
+   "text": "बाण भी चढ़ाया, और बोले, आप ब्राह्मण हैं, मैं आपको नहीं मारूँगा।",
+   "caps": "*बाण भी | *चढ़ाया | और *बोले | आप *ब्राह्मण हैं | मैं *आपको | नहीं *मारूँगा"
+  },
+  {
+   "text": "पर ये बाण व्यर्थ नहीं जाएगा।",
+   "caps": "पर ये *बाण | *व्यर्थ | नहीं *जाएगा"
+  },
+  {
+   "text": "बताइए, आपकी चलने की गति नष्ट करूँ, या तप से कमाए हुए लोक?",
+   "caps": "*बताइए | आपकी *चलने की | *गति | *नष्ट करूँ | *या | *तप से | कमाए हुए *लोक?"
+  },
+  {
+   "text": "परशुराम का तेज फीका पड़ गया, उन्होंने पहचान लिया, राम स्वयं विष्णु हैं।",
+   "caps": "परशुराम का *तेज | *फीका पड़ गया | उन्होंने *पहचान लिया | *राम | *स्वयं | *विष्णु हैं"
+  },
+  {
+   "text": "बोले, मेरी गति रहने दो, मेरे तप के लोक नष्ट कर दो।",
+   "caps": "*बोले | मेरी *गति | *रहने दो | मेरे *तप के | *लोक | *नष्ट कर दो"
+  },
+  {
+   "text": "राम ने बाण छोड़ा, और वो सारे लोक नष्ट हो गए।",
+   "caps": "राम ने *बाण | *छोड़ा | और वो *सारे लोक | *नष्ट हो गए"
+  },
+  {
+   "text": "परशुराम ने राम की परिक्रमा की, और महेंद्र पर्वत चले गए।",
+   "caps": "परशुराम ने *राम की | *परिक्रमा की | और *महेंद्र | *पर्वत | *चले गए"
+  },
+  {
+   "text": "और राम ने वो विष्णु धनुष, वरुण देव को सौंप दिया।",
+   "caps": "और *राम ने | वो *विष्णु धनुष | *वरुण देव को | *सौंप दिया"
+  },
+  {
+   "text": "और हाँ, लक्ष्मण और परशुराम की लंबी बहस, रामचरितमानस में है, वाल्मीकि में नहीं।",
+   "caps": "और *हाँ | *लक्ष्मण और | *परशुराम की | लंबी *बहस | *रामचरितमानस | में *है | *वाल्मीकि में | *नहीं"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, सच्चा बल वही है, जो विनम्रता के साथ हो।",
+   "caps": "*सीख यही है | *सच्चा बल | *वही है | जो *विनम्रता | के *साथ हो",
+   "gap": 0.15
+  }
+ ]
+}
