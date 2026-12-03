@@ -1,0 +1,108 @@
+{
+ "title": "कुंभकर्ण को कैसे जगाया",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana, Yuddha Kanda 59: when Ravana first fights Rama himself, Rama cuts his bow, kills his charioteer and horses and knocks off his crown with an arrow; Rama does not kill him but tells him he is tired from battle, to go back to Lanka, rest, and return to fight",
+  "Yuddha Kanda 60.1-10: Ravana returns ashamed, remembers Brahma's curses and boons, and orders that Kumbhakarna be woken",
+  "Yuddha Kanda 61: Vibhishana tells Rama that because of Brahma's decree Kumbhakarna sleeps for six months and wakes for one day (see the earlier reel, Uttara Kanda 10, for how he got the sleep)",
+  "Yuddha Kanda 60: the rakshasas go to Kumbhakarna's huge cave; his breath blows them back; they heap mountains of food before him (deer, buffaloes, boars, heaps of rice) and smear him with sandal paste and garlands",
+  "Yuddha Kanda 60: they blow conches, beat drums (bheri, mridanga), roar like thunderclouds, and strike him with clubs, maces, pestles and rocks; they pull his hair, bite his ears and pour pitchers of water in his ears, but he keeps sleeping",
+  "Yuddha Kanda 60: at last they drive a thousand elephants over his body; only then does he feel a slight touch and wake, yawning hugely",
+  "Yuddha Kanda 60: hungry, he eats the food and drinks; then asks why he was woken, whether the king is in danger; the minister Yupaksha tells him Rama has besieged Lanka and Ravana was defeated",
+  "Yuddha Kanda 63: before going to war, Kumbhakarna rebukes Ravana for abducting Sita without counsel and doing the wrong thing first, but still agrees to fight for his brother",
+  "The lesson line (strength on the side of adharma ends in defeat) is the traditional reading; no violence shown."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि कुंभकर्ण को जगाने के लिए, उसके ऊपर हज़ार हाथी चलाए गए थे?",
+   "caps": "क्या आप *जानते हैं | कि *कुंभकर्ण को | *जगाने के लिए | उसके *ऊपर | *हज़ार हाथी | *चलाए गए थे?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "जब रावण पहली बार ख़ुद राम से लड़ने आया, तो राम ने बाण से उसका मुकुट गिरा दिया।",
+   "caps": "जब *रावण | *पहली बार | ख़ुद *राम से | *लड़ने आया | तो राम ने *बाण से | उसका *मुकुट | *गिरा दिया"
+  },
+  {
+   "text": "और बोले, तुम थके हुए हो, लौट जाओ, आराम करके फिर लड़ने आना।",
+   "caps": "और *बोले | तुम *थके हुए हो | *लौट जाओ | *आराम करके | फिर *लड़ने आना"
+  },
+  {
+   "text": "शर्मिंदा रावण ने महल लौटकर आदेश दिया, कुंभकर्ण को जगाओ!",
+   "caps": "*शर्मिंदा रावण ने | *महल लौटकर | *आदेश दिया | *कुंभकर्ण को | *जगाओ!"
+  },
+  {
+   "text": "पर कुंभकर्ण तो एक विशाल गुफ़ा में, गहरी नींद सो रहा था।",
+   "caps": "पर *कुंभकर्ण तो | एक *विशाल गुफ़ा में | *गहरी नींद | *सो रहा था"
+  },
+  {
+   "text": "ब्रह्मा जी के वचन से, वो छह महीने सोता, और बस एक दिन जागता था।",
+   "caps": "*ब्रह्मा जी के | *वचन से | वो *छह महीने | *सोता | और बस *एक दिन | *जागता था"
+  },
+  {
+   "text": "उसकी साँसों के झोंके से, राक्षस ही पीछे उड़ जाते थे।",
+   "caps": "उसकी *साँसों के | *झोंके से | *राक्षस ही | पीछे *उड़ जाते थे"
+  },
+  {
+   "text": "राक्षसों ने उसके सामने, खाने के पहाड़ लगा दिए, हिरण, भैंसे, और चावल के ढेर।",
+   "caps": "राक्षसों ने *उसके सामने | *खाने के | *पहाड़ | लगा *दिए | *हिरण | *भैंसे | और *चावल के ढेर"
+  },
+  {
+   "text": "फिर शंख बजाए, नगाड़े पीटे, और बादलों की तरह गरजे।",
+   "caps": "फिर *शंख बजाए | *नगाड़े पीटे | और *बादलों की | तरह *गरजे"
+  },
+  {
+   "text": "किसी ने बाल खींचे, किसी ने कान में घड़ों से पानी डाला।",
+   "caps": "किसी ने *बाल खींचे | किसी ने *कान में | *घड़ों से | *पानी डाला"
+  },
+  {
+   "text": "गदा, मूसल और पत्थरों से भी मारा, पर कुंभकर्ण सोता ही रहा।",
+   "caps": "*गदा | *मूसल और | *पत्थरों से | भी *मारा | पर *कुंभकर्ण | *सोता ही रहा"
+  },
+  {
+   "text": "आख़िर में, उसके शरीर पर हज़ार हाथी दौड़ाए गए।",
+   "caps": "*आख़िर में | उसके *शरीर पर | *हज़ार हाथी | *दौड़ाए गए"
+  },
+  {
+   "text": "तब जाकर उसे हल्का सा स्पर्श महसूस हुआ, और वो जागा।",
+   "caps": "तब *जाकर | उसे *हल्का सा | *स्पर्श | *महसूस हुआ | और वो *जागा"
+  },
+  {
+   "text": "एक बड़ी जम्हाई ली, और सामने रखा सारा भोजन खा गया।",
+   "caps": "एक बड़ी *जम्हाई ली | और *सामने रखा | *सारा भोजन | *खा गया"
+  },
+  {
+   "text": "फिर पूछा, मुझे क्यों जगाया? क्या राजा पर कोई संकट है?",
+   "caps": "फिर *पूछा | मुझे *क्यों जगाया? | क्या *राजा पर | कोई *संकट है?"
+  },
+  {
+   "text": "मंत्री यूपाक्ष ने बताया, राम ने लंका घेर ली है, और महाराज रावण हार कर लौटे हैं।",
+   "caps": "मंत्री *यूपाक्ष ने | *बताया | *राम ने | *लंका | *घेर ली है | और *महाराज रावण | *हार कर | *लौटे हैं"
+  },
+  {
+   "text": "और हाँ, युद्ध में जाने से पहले, कुंभकर्ण ने सीता हरण के लिए, रावण को डाँटा भी था।",
+   "caps": "और *हाँ | *युद्ध में | जाने से *पहले | *कुंभकर्ण ने | *सीता हरण के लिए | *रावण को | *डाँटा | भी *था"
+  },
+  {
+   "text": "पर भाई का साथ नहीं छोड़ा, और युद्ध के लिए निकल पड़ा।",
+   "caps": "पर *भाई का साथ | नहीं *छोड़ा | और *युद्ध के लिए | *निकल पड़ा"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, ताक़त कितनी भी बड़ी हो, अधर्म के साथ खड़ी हो, तो हार ही मिलती है।",
+   "caps": "*सीख यही है | *ताक़त | कितनी भी *बड़ी हो | *अधर्म के साथ | *खड़ी हो | तो *हार ही | *मिलती है",
+   "gap": 0.15
+  }
+ ]
+}
