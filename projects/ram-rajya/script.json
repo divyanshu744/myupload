@@ -1,0 +1,104 @@
+{
+ "title": "राम राज्य कितने साल चला",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 1.97 (Narada's summary to Valmiki, told in the future tense at the very start of the epic): dasha varsha sahasrani dasha varsha shatani cha, ramo rajyam upasitva brahmalokam prayasyati = ten thousand years and ten hundred years (11,000) of rule",
+  "Yuddha Kanda 128.106 (Gita Press numbering; 131 in some editions): dasha varsha sahasrani dasha varsha shatani cha, bhratribhih sahitah shriman ramo rajyam akarayat",
+  "Yuddha Kanda 128: Rama returns to Ayodhya after fourteen years; vanaras bring water from the four oceans; Vasishtha with the other sages consecrates Rama seated with Sita on the jewelled throne",
+  "Yuddha Kanda 128: Vasishtha places on Rama's head the jewelled crown made by Brahma, with which Manu and the kings of his line had been crowned",
+  "Yuddha Kanda 128.93-95: Rama urges Lakshmana to become Yuvaraja; Lakshmana does not accept, so Rama installs Bharata as Yuvaraja",
+  "Yuddha Kanda 128: Rama gives Sita a pearl necklace; she glances at Hanuman; Rama tells her to give it to the one she is most pleased with, and she gives it to Hanuman",
+  "Yuddha Kanda 128.97-105 and Bala Kanda 1.90-93: in Rama's reign no widows lamented, no fear of snakes/wild beasts or disease, no thieves, no fear of famine (Bala 1.90), no one grieving (vishoka), elders never performed funeral rites for the young, trees always bore flowers and fruit, rain came on time, the wind was pleasant, people lived thousands of years, and their talk was only 'Rama, Rama, Rama'",
+  "Bala Kanda 1.94: Rama performs a hundred Ashvamedha sacrifices (ashvamedha-shataih) and gives countless cows to the learned",
+  "The numbers are as the text gives them; the lesson line (a king who follows dharma makes his people happy) is the traditional reading."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि वाल्मीकि रामायण के अनुसार, राम ने ग्यारह हज़ार साल राज किया था?",
+   "caps": "क्या आप *जानते हैं | कि *वाल्मीकि रामायण | के *अनुसार | *राम ने | *ग्यारह हज़ार साल | *राज किया था?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "लंका जीतकर, चौदह साल बाद, राम अयोध्या लौटे।",
+   "caps": "*लंका जीतकर | *चौदह साल बाद | राम *अयोध्या | *लौटे"
+  },
+  {
+   "text": "वानर चार समुद्रों का जल लेकर आए, और गुरु वसिष्ठ ने राम और सीता का राज्याभिषेक किया।",
+   "caps": "*वानर | *चार समुद्रों का | *जल लेकर आए | और गुरु *वसिष्ठ ने | राम और *सीता का | *राज्याभिषेक | *किया"
+  },
+  {
+   "text": "और सिर पर वो मुकुट रखा गया, जो ख़ुद ब्रह्मा जी ने बनाया था।",
+   "caps": "और *सिर पर | वो *मुकुट | रखा *गया | जो ख़ुद *ब्रह्मा जी ने | *बनाया था"
+  },
+  {
+   "text": "राम ने लक्ष्मण को युवराज बनाना चाहा, पर लक्ष्मण ने मना कर दिया।",
+   "caps": "राम ने *लक्ष्मण को | *युवराज | बनाना *चाहा | पर *लक्ष्मण ने | *मना कर दिया"
+  },
+  {
+   "text": "तब भरत युवराज बने।",
+   "caps": "तब *भरत | *युवराज बने"
+  },
+  {
+   "text": "राम ने सीता जी को मोतियों का हार दिया, और कहा, जिससे सबसे ज़्यादा प्रसन्न हो, उसे दे दो।",
+   "caps": "राम ने *सीता जी को | *मोतियों का हार | *दिया | और *कहा | जिससे *सबसे | ज़्यादा *प्रसन्न हो | उसे *दे दो"
+  },
+  {
+   "text": "सीता जी ने वो हार, हनुमान जी को पहना दिया।",
+   "caps": "*सीता जी ने | वो *हार | *हनुमान जी को | *पहना दिया"
+  },
+  {
+   "text": "अब सुनिए, राम राज्य कैसा था।",
+   "caps": "अब *सुनिए | *राम राज्य | *कैसा था"
+  },
+  {
+   "text": "कोई विधवा नहीं रोती थी, न साँपों का डर था, न रोगों का।",
+   "caps": "कोई *विधवा | नहीं *रोती थी | न *साँपों का | *डर था | न *रोगों का"
+  },
+  {
+   "text": "कहीं कोई चोर नहीं था, न कोई भूखा, न कोई दुखी।",
+   "caps": "कहीं कोई *चोर | *नहीं था | न कोई *भूखा | न कोई *दुखी"
+  },
+  {
+   "text": "और किसी बूढ़े को, अपने बच्चे का अंतिम संस्कार, नहीं करना पड़ा।",
+   "caps": "और किसी *बूढ़े को | अपने *बच्चे का | *अंतिम संस्कार | *नहीं | करना *पड़ा"
+  },
+  {
+   "text": "पेड़ हमेशा फलों और फूलों से लदे रहते, बादल समय पर बरसते, और हवा सुखद बहती।",
+   "caps": "*पेड़ हमेशा | *फलों और | *फूलों से | *लदे रहते | *बादल | समय पर *बरसते | और *हवा | *सुखद बहती"
+  },
+  {
+   "text": "लोग हज़ारों साल जीते, और सबकी ज़ुबान पर बस एक नाम था, राम, राम, राम।",
+   "caps": "लोग *हज़ारों साल | *जीते | और सबकी *ज़ुबान पर | बस *एक नाम था | *राम | *राम | *राम"
+  },
+  {
+   "text": "राम ने सौ अश्वमेध यज्ञ किए, और अनगिनत गायें दान कीं।",
+   "caps": "राम ने *सौ | *अश्वमेध यज्ञ | *किए | और *अनगिनत | *गायें | *दान कीं"
+  },
+  {
+   "text": "और दस हज़ार साल, और दस सौ साल, यानी पूरे ग्यारह हज़ार साल राज किया।",
+   "caps": "और *दस हज़ार साल | और *दस सौ साल | *यानी पूरे | *ग्यारह हज़ार साल | *राज किया"
+  },
+  {
+   "text": "और ये गिनती रामायण के पहले ही सर्ग में है, जहाँ नारद मुनि, वाल्मीकि को पूरी कथा पहले ही सुना देते हैं।",
+   "caps": "और ये *गिनती | रामायण के *पहले ही | *सर्ग में है | जहाँ *नारद मुनि | *वाल्मीकि को | पूरी *कथा | पहले ही *सुना देते हैं"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, जहाँ राजा धर्म पर चले, वहीं प्रजा सुखी रहती है, और वही है राम राज्य।",
+   "caps": "*सीख यही है | जहाँ *राजा | *धर्म पर चले | वहीं *प्रजा | *सुखी रहती है | और *वही है | *राम राज्य",
+   "gap": 0.15
+  }
+ ]
+}

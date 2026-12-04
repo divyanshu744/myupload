@@ -33,7 +33,7 @@ only folk/later tradition, say "मान्यता है" and mark it in sou
 - [x] bhima-hanuman | भीम और हनुमान की मुलाक़ात | Mahabharata, Vana Parva 146-150 | क्या आप जानते हैं, हनुमान जी महाभारत में भी आते हैं? (posted 2026-12-28)
 - [x] parashuram-dhanush | परशुराम का विष्णु धनुष | Valmiki Ramayana, Bala Kanda 74-76 | क्या आप जानते हैं, शिव धनुष टूटने के बाद राम को एक और धनुष चढ़ाना पड़ा? (posted 2026-12-29)
 - [x] kumbhakarna-jagana | कुंभकर्ण को कैसे जगाया | Valmiki Ramayana, Yuddha Kanda 60 | क्या आप जानते हैं, कुंभकर्ण को जगाने के लिए हाथी उस पर चलाए गए? (posted 2026-12-30)
-- [ ] ram-rajya | राम राज्य कितने साल चला | Valmiki Ramayana, Bala Kanda 1 and Yuddha Kanda 128 | क्या आप जानते हैं, वाल्मीकि के अनुसार राम ने ग्यारह हज़ार साल राज किया?
+- [x] ram-rajya | राम राज्य कितने साल चला | Valmiki Ramayana, Bala Kanda 1 and Yuddha Kanda 128 | क्या आप जानते हैं, वाल्मीकि के अनुसार राम ने ग्यारह हज़ार साल राज किया? (posted 2026-12-31)
 - [ ] jambavan | जाम्बवान ने हनुमान को याद दिलाया | Valmiki Ramayana, Kishkindha Kanda 66-67 | क्या आप जानते हैं, हनुमान जी अपनी शक्ति भूल गए थे?
 - [ ] ram-sarayu | राम ने पृथ्वी कैसे छोड़ी | Valmiki Ramayana, Uttara Kanda 110 | क्या आप जानते हैं, राम ने सरयू नदी में देह त्यागी थी?
 - [x] barbarik | बर्बरीक, जिसने पूरा युद्ध देखा | Skanda Purana (Kaumarika Khanda) tradition | क्या आप जानते हैं, महाभारत का पूरा युद्ध एक कटे हुए सिर ने देखा? (skipped 2026-12-01: already in Metricool from the older batch, posting 2026-12-07)
