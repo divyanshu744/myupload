@@ -1,0 +1,124 @@
+{
+ "title": "नचिकेता और यमराज",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Katha Upanishad 1.1.1: Vajashravasa (Ushan, son of Vajashravas), desiring reward/heaven, gives away all he owns (the Vishvajit sacrifice); he has a son named Nachiketa",
+  "Katha Upanishad 1.1.2-3: while the gifts are being led away, faith (shraddha) enters the boy; he thinks: these cows have drunk their water, eaten their grass, given their milk, are barren; joyless are the worlds reached by one who gives such gifts",
+  "Katha Upanishad 1.1.4: he asks his father 'To whom will you give me?' a second and a third time; the father says 'To Death I give you' (mrityave tva dadami)",
+  "Katha Upanishad 1.1.5-9: Nachiketa goes to Yama's abode; Yama is away; the boy stays three nights without food; on his return Yama is told a Brahmin guest is like fire, and offers three boons for the three nights",
+  "Katha Upanishad 1.1.10-11: first boon: that his father be calm, free of anger, and recognise and welcome him when released; granted",
+  "Katha Upanishad 1.1.12-19: second boon: the fire (sacrifice) that leads to heaven; Yama teaches it and declares it shall be called by Nachiketa's name (the Nachiketa fire)",
+  "Katha Upanishad 1.1.20-22: third boon: the doubt whether a man exists or not after death; Yama says even the gods had this doubt of old, it is subtle; choose another boon",
+  "Katha Upanishad 1.1.23-25: Yama offers sons and grandsons living a hundred years, cattle, elephants, gold, horses, rule over the great earth, life as long as he wishes, and celestial maidens with chariots and music",
+  "Katha Upanishad 1.1.26-29: Nachiketa: these last only till tomorrow; man is not satisfied by wealth; keep your vehicles, your dance and song; I choose only this boon",
+  "Katha Upanishad 1.2.1-2: Yama: the good (shreyas) and the pleasant (preyas) are different; the wise choose the good; Nachiketa chose the good",
+  "Katha Upanishad 1.2.18: the knowing Self is not born and does not die; it is not killed when the body is killed (cf. Bhagavad Gita 2.20)",
+  "Katha Upanishad 1.3.14: uttishthata jagrata prapya varan nibodhata (arise, awake, approach the great teachers and learn), later made famous by Swami Vivekananda",
+  "The lesson line is the traditional reading of the story."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि एक छोटे बच्चे ने, स्वयं यमराज से मृत्यु का रहस्य पूछ लिया था?",
+   "caps": "क्या आप *जानते हैं | कि एक *छोटे बच्चे ने | *स्वयं | *यमराज से | *मृत्यु का | *रहस्य | पूछ *लिया था?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "कठ उपनिषद में, ऋषि वाजश्रवस ने स्वर्ग की इच्छा से, अपना सब कुछ दान करने का यज्ञ किया।",
+   "caps": "*कठ उपनिषद में | ऋषि *वाजश्रवस ने | *स्वर्ग की | *इच्छा से | अपना *सब कुछ | *दान करने का | *यज्ञ किया"
+  },
+  {
+   "text": "पर दान में दी जा रही गायें बूढ़ी थीं, जो दूध भी नहीं देती थीं।",
+   "caps": "पर *दान में | दी जा रही *गायें | *बूढ़ी थीं | जो *दूध भी | *नहीं | देती *थीं"
+  },
+  {
+   "text": "बेटे नचिकेता ने सोचा, ऐसा दान तो पुण्य नहीं, दुख देगा।",
+   "caps": "*बेटे | *नचिकेता ने | *सोचा | ऐसा *दान तो | *पुण्य नहीं | *दुख देगा"
+  },
+  {
+   "text": "उसने पिता से पूछा, पिताजी, आप मुझे किसे दान देंगे?",
+   "caps": "उसने *पिता से | *पूछा | *पिताजी | आप *मुझे | *किसे | दान *देंगे?"
+  },
+  {
+   "text": "एक बार, दो बार, तीन बार।",
+   "caps": "*एक बार | *दो बार | *तीन बार"
+  },
+  {
+   "text": "पिता गुस्से में बोले, जा, मैं तुझे मृत्यु को देता हूँ!",
+   "caps": "पिता *गुस्से में | *बोले | *जा | मैं *तुझे | *मृत्यु को | देता *हूँ!"
+  },
+  {
+   "text": "और नचिकेता, पिता का वचन निभाने, सच में यमलोक पहुँच गया।",
+   "caps": "और *नचिकेता | पिता का *वचन | *निभाने | सच में *यमलोक | *पहुँच गया"
+  },
+  {
+   "text": "यमराज घर पर नहीं थे, नचिकेता तीन रात भूखा, द्वार पर बैठा रहा।",
+   "caps": "*यमराज | घर पर *नहीं थे | नचिकेता *तीन रात | *भूखा | *द्वार पर | बैठा *रहा"
+  },
+  {
+   "text": "लौटकर यमराज बोले, तीन रातों के बदले, तीन वरदान माँगो।",
+   "caps": "*लौटकर | यमराज *बोले | *तीन रातों के | *बदले | तीन *वरदान | *माँगो"
+  },
+  {
+   "text": "पहला, मेरे पिता का गुस्सा शांत हो, और वो मुझे पहचान लें।",
+   "caps": "*पहला | मेरे *पिता का | *गुस्सा | *शांत हो | और वो मुझे *पहचान | *लें"
+  },
+  {
+   "text": "दूसरा, स्वर्ग ले जाने वाली यज्ञ की अग्नि का ज्ञान।",
+   "caps": "*दूसरा | *स्वर्ग | ले जाने *वाली | यज्ञ की *अग्नि का | *ज्ञान"
+  },
+  {
+   "text": "यमराज ने वो अग्नि सिखाई, और उसे नाम दिया, नचिकेता अग्नि।",
+   "caps": "यमराज ने वो *अग्नि | *सिखाई | और उसे *नाम दिया | *नचिकेता | *अग्नि"
+  },
+  {
+   "text": "और तीसरा, मरने के बाद मनुष्य रहता है या नहीं, ये रहस्य बताइए।",
+   "caps": "और *तीसरा | *मरने के | *बाद | *मनुष्य | रहता है या *नहीं | ये *रहस्य | *बताइए"
+  },
+  {
+   "text": "यमराज बोले, ये तो देवताओं को भी नहीं पता, कुछ और माँग लो।",
+   "caps": "यमराज *बोले | ये तो *देवताओं को | भी *नहीं पता | कुछ *और | *माँग लो"
+  },
+  {
+   "text": "सौ साल जीने वाले बेटे पोते, हाथी, घोड़े, सोना, पूरी पृथ्वी का राज, सब ले लो।",
+   "caps": "*सौ साल | जीने वाले *बेटे | *पोते | *हाथी | *घोड़े | *सोना | पूरी *पृथ्वी का | *राज | सब *ले लो"
+  },
+  {
+   "text": "नचिकेता बोला, ये सब तो कल तक का है, धन से मन नहीं भरता।",
+   "caps": "*नचिकेता | *बोला | ये सब तो *कल तक | का *है | *धन से | *मन | नहीं *भरता"
+  },
+  {
+   "text": "अपने घोड़े और नाच गाना आप ही रखिए, मुझे बस वही जवाब चाहिए।",
+   "caps": "अपने *घोड़े | और *नाच गाना | आप ही *रखिए | मुझे बस *वही | *जवाब | *चाहिए"
+  },
+  {
+   "text": "यमराज प्रसन्न हुए, बोले, तुमने सुख नहीं, श्रेय चुना है।",
+   "caps": "यमराज *प्रसन्न हुए | *बोले | तुमने *सुख नहीं | *श्रेय | *चुना है"
+  },
+  {
+   "text": "फिर बताया, आत्मा न जन्म लेती है, न मरती है, शरीर मरता है, आत्मा नहीं।",
+   "caps": "फिर *बताया | *आत्मा | न *जन्म | *लेती है | न *मरती है | *शरीर | *मरता है | आत्मा *नहीं"
+  },
+  {
+   "text": "और इसी कठ उपनिषद में है वो मंत्र, उत्तिष्ठत, जाग्रत, यानी उठो, जागो!",
+   "caps": "और इसी *कठ उपनिषद | में है वो *मंत्र | *उत्तिष्ठत | *जाग्रत | यानी *उठो | *जागो!"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, जो सुख नहीं, सच चुनता है, उसे मृत्यु भी नहीं डरा सकती।",
+   "caps": "*सीख यही है | जो *सुख नहीं | *सच | *चुनता है | उसे *मृत्यु भी | नहीं *डरा सकती",
+   "gap": 0.15
+  }
+ ]
+}
