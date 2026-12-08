@@ -39,7 +39,7 @@ only folk/later tradition, say "मान्यता है" and mark it in sou
 - [x] barbarik | बर्बरीक, जिसने पूरा युद्ध देखा | Skanda Purana (Kaumarika Khanda) tradition | क्या आप जानते हैं, महाभारत का पूरा युद्ध एक कटे हुए सिर ने देखा? (skipped 2026-12-01: already in Metricool from the older batch, posting 2026-12-07)
 - [x] ashtavakra | अष्टावक्र | Mahabharata, Vana Parva 132-134 | क्या आप जानते हैं, आठ जगह से टेढ़े बालक ने राजा जनक की सभा जीत ली? (skipped 2026-12-01: already in Metricool from the older batch, posting 2026-12-02)
 - [x] nachiketa | नचिकेता और यमराज | Katha Upanishad 1.1-1.2 | क्या आप जानते हैं, एक बच्चे ने यमराज से तीन वरदान माँगे? (posted 2027-01-03)
-- [ ] shabari | शबरी की प्रतीक्षा | Valmiki Ramayana, Aranya Kanda 74 (no "tasted berries" in Valmiki; that is later/folk, say "मान्यता है") | क्या आप जानते हैं, वाल्मीकि रामायण में शबरी के जूठे बेर नहीं हैं?
+- [x] shabari | शबरी की प्रतीक्षा | Valmiki Ramayana, Aranya Kanda 74 (no "tasted berries" in Valmiki; that is later/folk, say "मान्यता है") | क्या आप जानते हैं, वाल्मीकि रामायण में शबरी के जूठे बेर नहीं हैं? (posted 2027-01-04)
 - [ ] sanjeevani-do-baar | हनुमान जी दो बार पर्वत लाए | Valmiki Ramayana, Yuddha Kanda 74 and 101 | क्या आप जानते हैं, हनुमान जी औषधि का पर्वत दो बार लाए थे?
 - [ ] vali-ravana | वाली और रावण | Valmiki Ramayana, Uttara Kanda 34 | क्या आप जानते हैं, वाली रावण को काँख में दबाकर चार समुद्रों तक घूमा था?
 - [ ] trijata-swapna | त्रिजटा का सपना | Valmiki Ramayana, Sundara Kanda 27 | क्या आप जानते हैं, एक राक्षसी ने सपने में रावण की हार पहले ही देख ली थी?

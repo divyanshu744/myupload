@@ -1,0 +1,107 @@
+{
+ "title": "शबरी की प्रतीक्षा",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda 73: Kabandha, freed, tells Rama to go west to Lake Pampa and the Matanga forest, where the ascetic woman (shramani) Shabari, long-lived, who served the sages, will receive him",
+  "Valmiki Ramayana, Aranya Kanda 74.4-7: Rama and Lakshmana reach Shabari's ashram on the bank of Pampa; the siddha ascetic rises with folded hands, clasps the feet of Rama and of Lakshmana, and offers water for the feet (padya) and for sipping (achamaniya) as prescribed",
+  "Valmiki Ramayana, Aranya Kanda 74.10-16: Shabari says her tapas is fulfilled today and her service to her gurus has borne fruit; when Rama reached Chitrakuta, the sages she served rose to heaven in shining vimanas and told her that Rama would come to this ashram, that she should receive him and Lakshmana as guests, and that after seeing him she would go to the imperishable worlds",
+  "Valmiki Ramayana, Aranya Kanda 74.17: 'I have gathered for you, best of men, many kinds of forest produce (vanya) grown on the bank of Pampa': fruits gathered, with no mention of tasting them first",
+  "Shabari tasting the berries (jhoothe ber) before offering them is not in Valmiki; it comes from later Ramkatha and devotional tradition, told in the reel as 'मान्यता है'",
+  "Valmiki Ramayana, Aranya Kanda 74.21-27: she shows Rama the Matanga forest: the altar (vedi) where her gurus worshipped still lights up the place with their tejas; the seven seas (sapta sagara) came there at their mere thought; the bark garments they hung on the trees after bathing have still not dried",
+  "Valmiki Ramayana, Aranya Kanda 74.31-35: with Rama's permission she offers her body into the fire and rises in a divine form, in divine garments and ornaments, lighting the place like a flash of lightning, and goes to the holy world where her gurus dwell",
+  "The lesson line is the traditional reading of the story."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि वाल्मीकि रामायण में, शबरी के जूठे बेर हैं ही नहीं?",
+   "caps": "क्या आप *जानते हैं | कि *वाल्मीकि | *रामायण में | *शबरी के | *जूठे बेर | हैं ही *नहीं?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "कबंध ने राम को बताया, पंपा सरोवर के किनारे, एक तपस्विनी आपकी राह देख रही है।",
+   "caps": "*कबंध ने | राम को *बताया | *पंपा सरोवर के | *किनारे | एक *तपस्विनी | आपकी *राह | देख *रही है"
+  },
+  {
+   "text": "उसका नाम था शबरी, जो मतंग ऋषि के शिष्यों की सेवा करती थी।",
+   "caps": "उसका *नाम था | *शबरी | जो *मतंग ऋषि के | *शिष्यों की | *सेवा | करती *थी"
+  },
+  {
+   "text": "जब राम चित्रकूट पहुँचे थे, तब उसके गुरु, दिव्य विमानों में स्वर्ग चले गए।",
+   "caps": "जब राम *चित्रकूट | *पहुँचे थे | तब उसके *गुरु | *दिव्य | *विमानों में | *स्वर्ग | चले *गए"
+  },
+  {
+   "text": "जाते हुए बोले, शबरी, राम यहाँ आएँगे, उनका सत्कार करना।",
+   "caps": "जाते हुए *बोले | *शबरी | *राम | यहाँ *आएँगे | उनका *सत्कार | *करना"
+  },
+  {
+   "text": "उनके दर्शन के बाद ही, तुम्हें उत्तम लोक मिलेगा।",
+   "caps": "उनके *दर्शन के | *बाद ही | तुम्हें *उत्तम लोक | *मिलेगा"
+  },
+  {
+   "text": "और शबरी, बरसों तक, राम की प्रतीक्षा करती रही।",
+   "caps": "और *शबरी | *बरसों तक | राम की *प्रतीक्षा | करती *रही"
+  },
+  {
+   "text": "फिर एक दिन, राम और लक्ष्मण, सच में उसके आश्रम पहुँचे।",
+   "caps": "फिर *एक दिन | *राम और | *लक्ष्मण | *सच में | उसके *आश्रम | *पहुँचे"
+  },
+  {
+   "text": "शबरी उठी, हाथ जोड़े, और दोनों के चरण छुए।",
+   "caps": "शबरी *उठी | हाथ *जोड़े | और *दोनों के | *चरण छुए"
+  },
+  {
+   "text": "पैर धोने को जल दिया, और आचमन का जल भी।",
+   "caps": "पैर *धोने को | *जल दिया | और *आचमन का | जल *भी"
+  },
+  {
+   "text": "फिर बोली, आज मेरा तप सफल हो गया।",
+   "caps": "फिर *बोली | *आज | मेरा *तप | *सफल | हो *गया"
+  },
+  {
+   "text": "और पंपा के किनारे से, आपके लिए तरह तरह के, वन के फल इकट्ठे किए हैं।",
+   "caps": "और *पंपा के | *किनारे से | *आपके लिए | तरह *तरह के | *वन के फल | *इकट्ठे | किए *हैं"
+  },
+  {
+   "text": "बस, फल इकट्ठे किए। चखकर देने की बात, वाल्मीकि ने कहीं नहीं लिखी।",
+   "caps": "*बस | फल *इकट्ठे किए | *चखकर | देने की *बात | *वाल्मीकि ने | कहीं *नहीं | *लिखी"
+  },
+  {
+   "text": "मान्यता है कि शबरी ने बेर चखकर दिए, पर ये कथा बाद की रामकथाओं से आई है।",
+   "caps": "*मान्यता है | कि शबरी ने *बेर | *चखकर दिए | पर ये *कथा | *बाद की | *रामकथाओं से | आई *है"
+  },
+  {
+   "text": "फिर शबरी ने मतंग वन दिखाया, जहाँ गुरुओं की वेदी, आज भी चमक रही थी।",
+   "caps": "फिर शबरी ने *मतंग वन | *दिखाया | जहाँ *गुरुओं की | *वेदी | *आज भी | *चमक | रही *थी"
+  },
+  {
+   "text": "उनके ध्यान से वहाँ सातों समुद्र आ गए थे, और उनके वल्कल वस्त्र, अब तक सूखे नहीं थे।",
+   "caps": "उनके *ध्यान से | वहाँ *सातों | *समुद्र | आ *गए थे | और उनके *वल्कल | *वस्त्र | अब तक *सूखे | *नहीं थे"
+  },
+  {
+   "text": "फिर राम की आज्ञा लेकर, शबरी ने अपना शरीर, अग्नि को सौंप दिया।",
+   "caps": "फिर राम की *आज्ञा | *लेकर | शबरी ने *अपना | *शरीर | *अग्नि को | *सौंप | *दिया"
+  },
+  {
+   "text": "और बिजली जैसी चमकती दिव्य देह में, अपने गुरुओं के लोक चली गई।",
+   "caps": "और *बिजली जैसी | *चमकती | *दिव्य | *देह में | अपने *गुरुओं के | *लोक | चली *गई"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, सच्ची भक्ति प्रतीक्षा करना जानती है, और भगवान ख़ुद चलकर आते हैं।",
+   "caps": "*सीख यही है | *सच्ची | *भक्ति | *प्रतीक्षा | करना *जानती है | और *भगवान | *ख़ुद | चलकर *आते हैं",
+   "gap": 0.15
+  }
+ ]
+}
