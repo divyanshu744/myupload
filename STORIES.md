@@ -41,7 +41,7 @@ only folk/later tradition, say "मान्यता है" and mark it in sou
 - [x] nachiketa | नचिकेता और यमराज | Katha Upanishad 1.1-1.2 | क्या आप जानते हैं, एक बच्चे ने यमराज से तीन वरदान माँगे? (posted 2027-01-03)
 - [x] shabari | शबरी की प्रतीक्षा | Valmiki Ramayana, Aranya Kanda 74 (no "tasted berries" in Valmiki; that is later/folk, say "मान्यता है") | क्या आप जानते हैं, वाल्मीकि रामायण में शबरी के जूठे बेर नहीं हैं? (posted 2027-01-04)
 - [x] sanjeevani-do-baar | हनुमान जी दो बार पर्वत लाए | Valmiki Ramayana, Yuddha Kanda 74 and 101 | क्या आप जानते हैं, हनुमान जी औषधि का पर्वत दो बार लाए थे? (posted 2027-01-05)
-- [ ] vali-ravana | वाली और रावण | Valmiki Ramayana, Uttara Kanda 34 | क्या आप जानते हैं, वाली रावण को काँख में दबाकर चार समुद्रों तक घूमा था?
+- [x] vali-ravana | वाली और रावण | Valmiki Ramayana, Uttara Kanda 34 | क्या आप जानते हैं, वाली रावण को काँख में दबाकर चार समुद्रों तक घूमा था? (posted 2027-01-06)
 - [ ] trijata-swapna | त्रिजटा का सपना | Valmiki Ramayana, Sundara Kanda 27 | क्या आप जानते हैं, एक राक्षसी ने सपने में रावण की हार पहले ही देख ली थी?
 - [ ] jatayu-mitra | जटायु दशरथ के मित्र | Valmiki Ramayana, Aranya Kanda 14 and 50-51 | क्या आप जानते हैं, जटायु राजा दशरथ के मित्र थे?
 - [ ] dhruva | ध्रुव तारा | Bhagavata Purana 4.8-4.9 | क्या आप जानते हैं, ध्रुव तारा एक पाँच साल के बच्चे के नाम पर है?
