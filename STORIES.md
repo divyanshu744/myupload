@@ -46,4 +46,4 @@ only folk/later tradition, say "मान्यता है" and mark it in sou
 - [x] jatayu-mitra | जटायु दशरथ के मित्र | Valmiki Ramayana, Aranya Kanda 14 and 50-51 | क्या आप जानते हैं, जटायु राजा दशरथ के मित्र थे? (posted 2027-01-08)
 - [x] dhruva | ध्रुव तारा | Bhagavata Purana 4.8-4.9 | क्या आप जानते हैं, ध्रुव तारा एक पाँच साल के बच्चे के नाम पर है? (posted 2027-01-09)
 - [x] vedavati | वेदवती और रावण | Valmiki Ramayana, Uttara Kanda 17 | क्या आप जानते हैं, सीता जी पिछले जन्म में वेदवती थीं? (posted 2027-01-10)
-- [ ] indrajit-nikumbhila | मेघनाद का अधूरा यज्ञ | Valmiki Ramayana, Yuddha Kanda 84-90 | क्या आप जानते हैं, मेघनाद को हराने के लिए उसका यज्ञ रोकना ज़रूरी था?
+- [x] indrajit-nikumbhila | मेघनाद का अधूरा यज्ञ | Valmiki Ramayana, Yuddha Kanda 84-90 | क्या आप जानते हैं, मेघनाद को हराने के लिए उसका यज्ञ रोकना ज़रूरी था? (posted 2027-01-11)
