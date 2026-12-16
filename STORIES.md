@@ -47,3 +47,4 @@ only folk/later tradition, say "मान्यता है" and mark it in sou
 - [x] dhruva | ध्रुव तारा | Bhagavata Purana 4.8-4.9 | क्या आप जानते हैं, ध्रुव तारा एक पाँच साल के बच्चे के नाम पर है? (posted 2027-01-09)
 - [x] vedavati | वेदवती और रावण | Valmiki Ramayana, Uttara Kanda 17 | क्या आप जानते हैं, सीता जी पिछले जन्म में वेदवती थीं? (posted 2027-01-10)
 - [x] indrajit-nikumbhila | मेघनाद का अधूरा यज्ञ | Valmiki Ramayana, Yuddha Kanda 84-90 | क्या आप जानते हैं, मेघनाद को हराने के लिए उसका यज्ञ रोकना ज़रूरी था? (posted 2027-01-11)
+- [x] lanka-dahan-sita | लंका जलाकर क्यों डरे हनुमान | Valmiki Ramayana, Sundara Kanda 53-56 | क्या आप जानते हैं, कि लंका जलाने के बाद हनुमान जी ख़ुद डर गए थे? (added by the daily run when the queue was empty; posted 2027-01-12)
