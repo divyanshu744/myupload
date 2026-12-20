@@ -1,0 +1,111 @@
+{
+ "title": "सीता जी ने सुनाई कौए की कहानी",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana (Gita Press numbering), Sundara Kanda 38.",
+  "Sundara 36-38: in the Ashoka grove Hanuman gives Sita Rama's ring; before leaving he asks her for a token (abhijnana) that Rama will recognise.",
+  "Sundara 38: Sita tells an episode known only to her and Rama: at Chitrakuta, near the Mandakini, while Rama slept with his head in her lap, a crow, said to be the son of Indra (Shakra), struck her with beak and claws; her blood woke Rama.",
+  "Sundara 38: Rama, angry, took a blade of darbha grass from his seat, charged it with the Brahmastra mantra and released it; the blazing grass chased the crow.",
+  "Sundara 38: the crow went to its father, to the devas and to the great sages, but none would give it refuge; it came back and fell at Rama's feet. Rama gave it refuge but the Brahmastra could not go in vain; the crow offered its right eye and the astra took it.",
+  "Sundara 38: Sita asks why Rama, who used the Brahmastra on a crow for her sake, tolerates the one who carried her off; she then unties her chudamani and gives it to Hanuman.",
+  "Folk belief (marked 'मान्यता है' in the reel): that is why the crow sees with one eye. Ramcharitmanas (Aranya Kand) names the crow Jayanta; not used here.",
+  "The lesson line (Rama never turns away one who truly seeks refuge) reflects Rama's sharanagati vow (Yuddha Kanda 18)."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि सीता जी ने हनुमान जी को, एक कौए की कहानी सुनाई थी?",
+   "caps": "क्या आप *जानते हैं | कि *सीता जी ने | *हनुमान जी को | एक *कौए की | *कहानी सुनाई थी?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "अशोक वाटिका में, हनुमान जी ने सीता जी को राम की अंगूठी दी।",
+   "caps": "*अशोक वाटिका में | *हनुमान जी ने | *सीता जी को | राम की *अंगूठी दी"
+  },
+  {
+   "text": "लौटते समय बोले, माँ, कोई ऐसी निशानी दीजिए, जो सिर्फ़ राम जानते हों।",
+   "caps": "*लौटते समय बोले | *माँ | कोई ऐसी *निशानी दीजिए | जो *सिर्फ़ राम | *जानते हों"
+  },
+  {
+   "text": "तब सीता जी ने एक राज़ की बात सुनाई।",
+   "caps": "तब *सीता जी ने | एक *राज़ की बात | *सुनाई"
+  },
+  {
+   "text": "वनवास में चित्रकूट पर, मंदाकिनी नदी के पास, राम सीता जी की गोद में सिर रखकर सो रहे थे।",
+   "caps": "वनवास में *चित्रकूट पर | *मंदाकिनी नदी के पास | राम *सीता जी की | *गोद में सिर रखकर | *सो रहे थे"
+  },
+  {
+   "text": "तभी एक कौआ आया, और अपनी चोंच से सीता जी को घायल करने लगा।",
+   "caps": "तभी एक *कौआ आया | और अपनी *चोंच से | *सीता जी को | *घायल करने लगा"
+  },
+  {
+   "text": "वो कोई साधारण कौआ नहीं था, वो देवराज इंद्र का पुत्र था।",
+   "caps": "वो कोई *साधारण | कौआ *नहीं था | वो देवराज *इंद्र का | *पुत्र था"
+  },
+  {
+   "text": "सीता जी के खून की बूँदें गिरीं, तो राम की नींद खुल गई।",
+   "caps": "सीता जी के *खून की | *बूँदें गिरीं | तो राम की *नींद | *खुल गई"
+  },
+  {
+   "text": "क्रोध में राम ने आसन से घास का एक तिनका उठाया, और उस पर ब्रह्मास्त्र का मंत्र पढ़कर छोड़ दिया।",
+   "caps": "*क्रोध में राम ने | आसन से *घास का | एक *तिनका उठाया | और *उस पर | *ब्रह्मास्त्र का | मंत्र पढ़कर *छोड़ दिया"
+  },
+  {
+   "text": "जलता हुआ तिनका कौए के पीछे भागा।",
+   "caps": "*जलता हुआ तिनका | कौए के *पीछे | *भागा"
+  },
+  {
+   "text": "कौआ अपने पिता इंद्र के पास भागा, फिर देवताओं के पास, फिर बड़े बड़े ऋषियों के पास।",
+   "caps": "कौआ अपने *पिता इंद्र | के पास *भागा | फिर *देवताओं के पास | फिर *बड़े बड़े | *ऋषियों के पास"
+  },
+  {
+   "text": "पर किसी ने उसे शरण नहीं दी।",
+   "caps": "पर *किसी ने | उसे *शरण | *नहीं दी"
+  },
+  {
+   "text": "आख़िर में वो लौटा, और राम के चरणों में गिर पड़ा।",
+   "caps": "*आख़िर में | वो *लौटा | और राम के *चरणों में | *गिर पड़ा"
+  },
+  {
+   "text": "राम ने उसे शरण दी, पर ब्रह्मास्त्र व्यर्थ नहीं जा सकता था।",
+   "caps": "राम ने उसे *शरण दी | पर *ब्रह्मास्त्र | *व्यर्थ नहीं | जा *सकता था"
+  },
+  {
+   "text": "तो कौए ने अपनी दाहिनी आँख दे दी, और अस्त्र ने उसकी आँख ले ली।",
+   "caps": "तो *कौए ने अपनी | *दाहिनी आँख दे दी | और *अस्त्र ने | उसकी *आँख ले ली"
+  },
+  {
+   "text": "मान्यता है, इसीलिए कौआ आज भी एक ही आँख से देखता है।",
+   "caps": "*मान्यता है | *इसीलिए कौआ | आज भी *एक ही आँख | से *देखता है"
+  },
+  {
+   "text": "फिर सीता जी बोलीं, एक कौए के लिए राम ने ब्रह्मास्त्र चला दिया था।",
+   "caps": "फिर *सीता जी बोलीं | एक *कौए के लिए | राम ने *ब्रह्मास्त्र | *चला दिया था"
+  },
+  {
+   "text": "तो मुझे हरने वाले रावण को, वो अब तक क्यों छोड़ रहे हैं?",
+   "caps": "तो मुझे *हरने वाले | *रावण को | वो *अब तक | *क्यों छोड़ रहे हैं?"
+  },
+  {
+   "text": "और अपनी चूड़ामणि उतारकर, उन्होंने हनुमान जी को दे दी।",
+   "caps": "और अपनी *चूड़ामणि | *उतारकर | उन्होंने *हनुमान जी को | *दे दी"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, जो सच्चे मन से शरण में आता है, राम उसे कभी नहीं ठुकराते।",
+   "caps": "*सीख यही है | जो *सच्चे मन से | *शरण में आता है | *राम उसे | *कभी नहीं | *ठुकराते",
+   "gap": 0.15
+  }
+ ]
+}
