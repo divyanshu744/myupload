@@ -54,6 +54,9 @@ def inline_fallback(P, S):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('project'); ap.add_argument('--audio'); a = ap.parse_args()
     P = Path(a.project); S = json.loads((P / 'script.json').read_text())
+    if not a.audio and str(S.get('voice', '')).startswith('h') and (P / 'data/lines.json').exists():
+        print('Hindi voice: Whisper small.en is English-only and misplaces the words; using the exact line times')
+        return inline_fallback(P, S)
     try:
         from faster_whisper import WhisperModel
         model = WhisperModel('small.en', device='cpu', compute_type='int8')
