@@ -1,0 +1,111 @@
+{
+ "title": "राम के दरबार में कुत्ते का न्याय",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, the interpolated (prakshipta) sargas placed after sarga 59; in Hari Prasad Shastri's translation chapters 59b-59c (wisdomlib.org, The Ramayana of Valmiki, Book 7). The reel says these sargas are considered later additions.",
+  "59b: Rama sends Lakshmana to look for petitioners; only a dog is at the gate; it will not enter without the king's leave. (Recounted from general knowledge of the episode; 59c was read directly.)",
+  "59c: the dog's head is gashed; the mendicant brahmin Sarvartha-siddha struck it with a staff without fault; he admits he was hungry after wandering for alms, the dog sat in the narrow road and moved reluctantly, and he struck it in anger.",
+  "59c: Rama asks the assembly for the punishment; Bhrigu, Angiras, Kutsa, Vasishtha, Kashyapa and others say a brahmin is exempt from punishment. The reel shortens this to 'he cannot be punished' and calls him a bhikshu.",
+  "59c: the dog asks that he be made head (kulapati) of the Kalanjara monastery; he rides off on an elephant, pleased; the counsellors are astonished; Rama says the dog knows the reason.",
+  "59c: the dog was head of that monastery in a former life, worshipped the gods, fed others and guarded the property, yet was reborn as a dog; an angry man cannot carry the post; those who take what belongs to gods and brahmins fall to hell.",
+  "59c: the dog goes to Kashi and begins a fast without water.",
+  "The lesson line is the reel's own moral, not a quote."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि राम के दरबार में, एक कुत्ता, न्याय माँगने आया था?",
+   "caps": "क्या आप *जानते हैं | कि *राम के दरबार में | एक *कुत्ता | *न्याय माँगने | *आया था?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "ये कथा, उत्तर कांड के उन सर्गों में है, जिन्हें बाद में जोड़ा हुआ माना जाता है।",
+   "caps": "ये *कथा | *उत्तर कांड के | उन *सर्गों में है | जिन्हें *बाद में | *जोड़ा हुआ | *माना जाता है"
+  },
+  {
+   "text": "एक सुबह, राम ने लक्ष्मण से कहा, देखो, द्वार पर कोई फ़रियादी तो नहीं?",
+   "caps": "*एक सुबह | *राम ने | *लक्ष्मण से कहा | *देखो | *द्वार पर कोई | *फ़रियादी तो नहीं?"
+  },
+  {
+   "text": "बाहर कोई इंसान नहीं था, बस एक कुत्ता बैठा था, जिसके सिर पर चोट थी।",
+   "caps": "बाहर *कोई इंसान | *नहीं था | बस *एक कुत्ता | *बैठा था | जिसके *सिर पर | *चोट थी"
+  },
+  {
+   "text": "लक्ष्मण ने उसे अंदर बुलाया, पर वो बोला, राजा की आज्ञा के बिना, मैं महल में कैसे आऊँ?",
+   "caps": "*लक्ष्मण ने | उसे *अंदर बुलाया | पर *वो बोला | राजा की *आज्ञा के बिना | मैं *महल में | *कैसे आऊँ?"
+  },
+  {
+   "text": "राम ने उसे तुरंत, भरी सभा में बुलाया, और कहा, बिना डरे बोलो।",
+   "caps": "*राम ने उसे | *तुरंत | *भरी सभा में | *बुलाया | और *कहा | *बिना डरे बोलो"
+  },
+  {
+   "text": "कुत्ता बोला, एक भिक्षु ने, बिना किसी अपराध के, मेरे सिर पर डंडा मारा।",
+   "caps": "*कुत्ता बोला | *एक भिक्षु ने | *बिना किसी | *अपराध के | मेरे *सिर पर | *डंडा मारा"
+  },
+  {
+   "text": "भिक्षु को बुलाया गया, और उसने अपनी ग़लती मान ली।",
+   "caps": "*भिक्षु को | *बुलाया गया | और *उसने अपनी | *ग़लती | *मान ली"
+  },
+  {
+   "text": "वो बोला, मैं दिन भर का भूखा था, ये रास्ते में बैठा था, देर से हटा, तो मुझे ग़ुस्सा आ गया।",
+   "caps": "*वो बोला | मैं *दिन भर का | *भूखा था | ये *रास्ते में | *बैठा था | *देर से हटा | तो मुझे *ग़ुस्सा | *आ गया"
+  },
+  {
+   "text": "राम ने सभा से पूछा, इसे क्या दंड दिया जाए? पर ऋषियों ने कहा, इसे दंड नहीं दे सकते।",
+   "caps": "*राम ने | *सभा से पूछा | इसे *क्या दंड | *दिया जाए? | पर *ऋषियों ने कहा | इसे *दंड | *नहीं दे सकते"
+  },
+  {
+   "text": "तब कुत्ता बोला, महाराज, इसे कालंजर मठ का, मुखिया बना दीजिए!",
+   "caps": "तब *कुत्ता बोला | *महाराज | इसे *कालंजर मठ का | *मुखिया | *बना दीजिए!"
+  },
+  {
+   "text": "राम ने बात मान ली, और भिक्षु, हाथी पर बैठकर, ख़ुशी-ख़ुशी चला गया।",
+   "caps": "राम ने *बात मान ली | और *भिक्षु | *हाथी पर | *बैठकर | *ख़ुशी-ख़ुशी | *चला गया"
+  },
+  {
+   "text": "पूरी सभा हैरान थी, ये सज़ा है, या इनाम?",
+   "caps": "*पूरी सभा | *हैरान थी | ये *सज़ा है | या *इनाम?"
+  },
+  {
+   "text": "राम बोले, इसका राज़, कुत्ता ही जानता है।",
+   "caps": "*राम बोले | इसका *राज़ | *कुत्ता ही | *जानता है"
+  },
+  {
+   "text": "कुत्ते ने बताया, पिछले जन्म में, मैं ही उस मठ का, मुखिया था!",
+   "caps": "*कुत्ते ने बताया | *पिछले जन्म में | *मैं ही | उस *मठ का | *मुखिया था!"
+  },
+  {
+   "text": "मैं पूजा करता था, सबको खिलाकर खाता था, मठ का धन सँभालता था, फिर भी, मुझे ये जन्म मिला।",
+   "caps": "मैं *पूजा करता था | *सबको खिलाकर | *खाता था | *मठ का धन | *सँभालता था | *फिर भी | मुझे *ये जन्म | *मिला"
+  },
+  {
+   "text": "तो सोचिए, जो इतना ग़ुस्सैल है, उस गद्दी पर, उसका क्या होगा?",
+   "caps": "तो *सोचिए | जो *इतना | *ग़ुस्सैल है | *उस गद्दी पर | उसका *क्या होगा?"
+  },
+  {
+   "text": "जो मठ और मंदिर का धन हड़पता है, उसका पतन, निश्चित है।",
+   "caps": "जो *मठ और | *मंदिर का धन | *हड़पता है | उसका *पतन | *निश्चित है"
+  },
+  {
+   "text": "इतना कहकर, कुत्ता काशी चला गया, और वहाँ उसने, अन्न-जल त्याग दिया।",
+   "caps": "*इतना कहकर | कुत्ता *काशी | *चला गया | और *वहाँ उसने | *अन्न-जल | *त्याग दिया"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, ऊँची कुर्सी इनाम नहीं, ज़िम्मेदारी है, और न्याय, सबका हक़ है।",
+   "caps": "*सीख यही है | *ऊँची कुर्सी | *इनाम नहीं | *ज़िम्मेदारी है | और *न्याय | *सबका हक़ है",
+   "gap": 0.15
+  }
+ ]
+}
