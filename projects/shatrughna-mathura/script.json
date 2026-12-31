@@ -1,0 +1,110 @@
+{
+ "title": "मथुरा किसने बसाई",
+ "voice": "hm_omega",
+ "speed": 1.5,
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda 61 (H. P. Shastri, wisdomlib.org): Rudra gives the pious asura Madhu a weapon from his own trident; it passes to his son Lavana, invulnerable while it is in his hand; the sages of the Yamuna ask Rama for help.",
+  "Uttara Kanda 62-63: Lavana lives in Madhuvana and feeds on creatures, ascetics above all; Shatrughna volunteers; Rama crowns him king of Madhu's city beforehand and gives him the arrow made for Madhu and Kaitabha, which he had not loosed even on Ravana; advice to block the city gate while Lavana is out without his trident.",
+  "Uttara Kanda 65-66: Shatrughna halts at Valmiki's hermitage; the same night Sita gives birth to Kusha and Lava.",
+  "Uttara Kanda 68-69: he crosses the Yamuna and stands at the gate; Lavana returns at noon and asks to fetch his weapon, Shatrughna refuses; a tree blow makes him faint; Lavana thinks him dead and does not fetch the trident; the arrow kills Lavana; the trident returns to Rudra.",
+  "Uttara Kanda 70: the city of Madhu (madhura, called deva-nirmita, 'built by the gods') is given to Shatrughna, peopled and beautified by him; it shines like a half moon on the bank of the Yamuna.",
+  "Bhagavata Purana 9.11.14: Shatrughna killed Lavana, son of Madhu, and made the city named Mathura in Madhuvana (basis of 'basaai').",
+  "The lesson line is the reel's own moral, not a quote."
+ ],
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, कि कृष्ण जी की मथुरा नगरी, राम जी के सबसे छोटे भाई, शत्रुघ्न ने बसाई थी?",
+   "caps": "क्या आप *जानते हैं | कि *कृष्ण जी की | *मथुरा नगरी | *राम जी के | सबसे *छोटे भाई | *शत्रुघ्न ने | *बसाई थी?"
+  },
+  {
+   "text": "नहीं? तो आइए, मैं बताता हूँ।",
+   "caps": "*नहीं? | तो *आइए | मैं *बताता हूँ",
+   "gap": 0.15
+  },
+  {
+   "text": "यमुना किनारे, मधुवन में, लवणासुर का आतंक था, वो ऋषियों को ही खा जाता था।",
+   "caps": "*यमुना किनारे | *मधुवन में | *लवणासुर का | *आतंक था | वो *ऋषियों को ही | *खा जाता था"
+  },
+  {
+   "text": "उसके पास था, शिव जी का दिया त्रिशूल, जो उसके पिता मधु को, वरदान में मिला था।",
+   "caps": "उसके *पास था | *शिव जी का | दिया *त्रिशूल | जो उसके *पिता | *मधु को | *वरदान में मिला था"
+  },
+  {
+   "text": "जब तक त्रिशूल हाथ में, तब तक लवण को, कोई नहीं मार सकता था।",
+   "caps": "जब तक *त्रिशूल | *हाथ में | तब तक *लवण को | *कोई नहीं | *मार सकता था"
+  },
+  {
+   "text": "डरे हुए ऋषि, राम जी के पास आए, तो शत्रुघ्न बोले, इस बार मैं जाऊँगा!",
+   "caps": "*डरे हुए ऋषि | *राम जी के | *पास आए | तो *शत्रुघ्न बोले | *इस बार | *मैं जाऊँगा!"
+  },
+  {
+   "text": "राम जी ने, जाने से पहले ही, उन्हें मधु की नगरी का राजा बना दिया।",
+   "caps": "*राम जी ने | जाने से *पहले ही | उन्हें *मधु की | *नगरी का | *राजा बना दिया"
+  },
+  {
+   "text": "और दिया एक दिव्य बाण, जो राम जी ने, रावण पर भी नहीं चलाया था!",
+   "caps": "और *दिया | एक *दिव्य बाण | जो *राम जी ने | *रावण पर भी | *नहीं चलाया था!"
+  },
+  {
+   "text": "साथ में एक राज़ बताया, लवण, त्रिशूल घर पर रखकर, शिकार पर जाता है।",
+   "caps": "साथ में एक *राज़ बताया | *लवण | *त्रिशूल | *घर पर रखकर | *शिकार पर | *जाता है"
+  },
+  {
+   "text": "बस उसी समय, नगर का दरवाज़ा रोक लेना।",
+   "caps": "बस *उसी समय | *नगर का | *दरवाज़ा | *रोक लेना"
+  },
+  {
+   "text": "शत्रुघ्न चल पड़े, और रास्ते में, वाल्मीकि जी के आश्रम में रुके।",
+   "caps": "*शत्रुघ्न | *चल पड़े | और *रास्ते में | *वाल्मीकि जी के | *आश्रम में रुके"
+  },
+  {
+   "text": "और उसी रात, वहाँ सीता जी ने, लव और कुश को जन्म दिया!",
+   "caps": "और *उसी रात | वहाँ *सीता जी ने | *लव और | *कुश को | *जन्म दिया!"
+  },
+  {
+   "text": "फिर यमुना पार करके, शत्रुघ्न, धनुष लेकर, नगर के दरवाज़े पर खड़े हो गए।",
+   "caps": "फिर *यमुना | *पार करके | *शत्रुघ्न | *धनुष लेकर | नगर के *दरवाज़े पर | *खड़े हो गए"
+  },
+  {
+   "text": "दोपहर में लवण लौटा, बोला, रुको, मैं अपना हथियार लेकर आता हूँ!",
+   "caps": "*दोपहर में | लवण *लौटा | बोला *रुको | मैं अपना *हथियार | *लेकर आता हूँ!"
+  },
+  {
+   "text": "शत्रुघ्न बोले, सामने आए दुश्मन को, जाने कौन देता है?",
+   "caps": "*शत्रुघ्न बोले | *सामने आए | *दुश्मन को | जाने *कौन देता है?"
+  },
+  {
+   "text": "लवण ने पेड़ उखाड़कर मारा, और शत्रुघ्न, बेहोश होकर गिर पड़े।",
+   "caps": "लवण ने *पेड़ | *उखाड़कर मारा | और *शत्रुघ्न | *बेहोश होकर | *गिर पड़े"
+  },
+  {
+   "text": "लवण ने समझा, ये तो मर गया, और यही उसकी भूल थी, वो त्रिशूल लेने गया ही नहीं!",
+   "caps": "लवण ने *समझा | ये तो *मर गया | और *यही उसकी | *भूल थी | वो *त्रिशूल | लेने *गया ही नहीं!"
+  },
+  {
+   "text": "तभी शत्रुघ्न को होश आया, और उन्होंने, वही दिव्य बाण चला दिया।",
+   "caps": "तभी *शत्रुघ्न को | *होश आया | और *उन्होंने | वही *दिव्य बाण | *चला दिया"
+  },
+  {
+   "text": "लवण गिर पड़ा, और त्रिशूल, वापस शिव जी के पास लौट गया।",
+   "caps": "लवण *गिर पड़ा | और *त्रिशूल | *वापस | *शिव जी के | पास *लौट गया"
+  },
+  {
+   "text": "शत्रुघ्न ने वहीं नगरी बसाई, जो यमुना किनारे, आधे चाँद जैसी चमकती थी, वही है, आज की मथुरा।",
+   "caps": "शत्रुघ्न ने *वहीं | *नगरी बसाई | जो *यमुना किनारे | *आधे चाँद जैसी | *चमकती थी | *वही है | आज की *मथुरा"
+  },
+  {
+   "text": "क्या आपको ये पता था? कमेंट में ज़रूर बताइए।",
+   "caps": "क्या *आपको | ये *पता था? | *कमेंट में | ज़रूर *बताइए"
+  },
+  {
+   "text": "सीख यही है, ताक़त हथियार में नहीं, सही मौक़ा पहचानने में है।",
+   "caps": "*सीख यही है | *ताक़त | *हथियार में नहीं | सही *मौक़ा | *पहचानने में है",
+   "gap": 0.15
+  }
+ ]
+}
